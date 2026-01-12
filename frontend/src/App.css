@@ -11,3 +11,25 @@
   height: 20px;
   cursor: pointer;
 }
+
+.cursor {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.pointer {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #5300ab;
+}
+
+.name-badge {
+  padding: 4px 12px;
+  color: white;
+  background: #5300ab;
+  border-radius: 24px;
+  font-weight: 600;
+}
